@@ -1,0 +1,17 @@
+[package]
+name = "tfhe-benchmarks"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+tfhe = { version = "=1.4.2", features = ["integer"] }
+
+[dev-dependencies]
+criterion = "0.7.0"
+rand = "0.8"
+
+[[bench]]
+path = "benches/tfhe_array_ops.rs"
+name = "tfhe_array_ops"
+harness = false
